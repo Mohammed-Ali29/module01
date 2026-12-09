@@ -1,0 +1,15 @@
+| Action                                                       | Owner        | Deadline                     |
+|--------------------------------------------------------------|--------------|------------------------------|
+| Confirm final glass globe quantity (1,500 or 1,800)          | You          | Dec 13                       |
+| Give Helena a firm answer on order quantity                  | You          | ASAP                         |
+| Schedule call with Helena                                    | You          | Within a few days            |
+| Send AUBE status update to Marek                             | You          | Dec 11, 9:00 AM              |
+| Reply to Sofia on packaging timeline / approval              | You          | ASAP                         |
+| Decide plan for 300 extra lamps (post-launch delivery)       | You          | Before launch                |
+| Deliver matt brass 3D renders                                | Sofia Reyes  | Dec 12                       |
+| Update packaging with new logo                               | Sofia Reyes  | By Dec 19                    |
+| Deliver 3 matt brass prototypes                              | Thomas Petit | Dec 18                       |
+| Assemble lamps                                               | Thomas Petit | ~2 weeks after globes arrive |
+| Deliver 1,500 glass globes                                   | Kofi Mensah  | Dec 30                       |
+| Deliver 300 extra globes (if ordered)                        | Kofi Mensah  | 1 week after first delivery  |
+| Confirm/book transport                                       | Aiko Nguyen  | Dec 13                       |
